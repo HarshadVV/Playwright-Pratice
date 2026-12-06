@@ -31,7 +31,7 @@ test("Pratice Test 5", async({page})=>{
 })
 
 test("Pratice Test 6", async({page})=>{
-    console.log("Started Pratice Test 6")
-    console.log("Ending Practice Test 6")
+    console.log("Started Pratice the Test 6")
+    console.log("Ending Practice the Test 6")
 })
 
