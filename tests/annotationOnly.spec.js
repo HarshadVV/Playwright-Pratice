@@ -1,29 +1,29 @@
 import{test, expect} from "@playwright/test"
 
-//test.only(): Declare a focused test, the test marked as only will be run and nothing else
-test.describe.only("Practice of grouping 1,2,3", async()=>{
-test("Pratice Test 1", async({page})=>{
-    console.log("Started Pratice Test 1")
-    console.log("Ending Practice Test 1")
-})
+// test.only(): Declare a focused test, the test marked as only will be run and nothing else
+// tests.only("Practice of grouping 1,2,3", async()=>{
+//  test("Pratice Test 1", async({page})=>{
+//     console.log("Started Pratice Test 1")
+//      console.log("Ending Practice Test 1")
+//  })
 
-test("Pratice Test 2", async({page})=>{
-    console.log("Started Pratice Test 2")
-    console.log("Ending Practice Test 2")
-})
+// test("Pratice Test 2", async({page})=>{
+//     console.log("Started Pratice Test 2")
+//     console.log("Ending Practice Test 2")
+// })
 
-test("Pratice Test 3", async({page})=>{
-    console.log("Started Pratice Test 3")
-    console.log("Ending Practice Test 3")
-})
+// test("Pratice Test 3", async({page})=>{
+//     console.log("Started Pratice Test 3")
+//     console.log("Ending Practice Test 3")
+// })
 
-})
+// })
 
 
-test.only("Pratice Test 4", async({page})=>{
-    console.log("Started Pratice Test 4")
-    console.log("Ending Practice Test 4")
-})
+// test.only("Pratice Test 4", async({page})=>{
+//     console.log("Started Pratice Test 4")
+//     console.log("Ending Practice Test 4")
+// })
 
 test("Pratice Test 5", async({page})=>{
     console.log("Started Pratice Test 5")
