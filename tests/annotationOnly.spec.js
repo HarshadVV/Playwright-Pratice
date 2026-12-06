@@ -1,7 +1,7 @@
 import{test, expect} from "@playwright/test"
 
 //test.only(): Declare a focused test, the test marked as only will be run and nothing else
-test.describe.only("Practice of grouping 1,2,3", async()=>{
+test.only("Practice of grouping 1,2,3", async()=>{
 test("Pratice Test 1", async({page})=>{
     console.log("Started Pratice Test 1")
     console.log("Ending Practice Test 1")
