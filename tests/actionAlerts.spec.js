@@ -41,18 +41,28 @@ test("Prompt Accept", async({page})=>{
     
 })
 
-test("Promptwithout input", async({page})=>{
 
-    await page.goto("https://the-internet.herokuapp.com/javascript_alerts")
-    page.on("dialog",dialog=>{
-        expect(dialog.type()).toEqual("prompt")
-        expect(dialog.message()).toEqual("I am a JS prompt")
-        expect(dialog.defaultValue()).toEqual()
-        dialog.accept()
-    })
-    
-    await page.locator("//button[@onclick='jsPrompt()']").click()
-    
-    
-   
-})
+test("Prompt without input", async ({ page }) => {
+
+    await page.goto("https://the-internet.herokuapp.com/javascript_alerts");
+
+    page.once("dialog", async dialog => {
+
+        try {
+            expect(dialog.type()).toBe("prompt");
+
+            expect(dialog.message()).toBe("I am a JS prompt");
+
+            expect(dialog.defaultValue()).toBe("");
+
+        } finally {
+            await dialog.accept();
+        }
+
+    });
+
+    await page.locator("//button[@onclick='jsPrompt()']").click();
+
+    await expect(page.locator("#result"))
+        .toHaveText("You entered:");
+});
