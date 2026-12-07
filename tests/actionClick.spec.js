@@ -6,7 +6,7 @@ test("Click Method", async({page})=>{
     //click()-This method performes simple human click on the element
     await page.goto("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login")
     await page.locator("//p[@class='oxd-text oxd-text--p orangehrm-login-forgot-header']").click()
-    await page.locator("//button[normalize-space()='Cancel']").click()
+    
     
    
 })
@@ -30,7 +30,7 @@ test("Programatic click", async ({page})=>{
 
     //Programatic click()->
     await page.goto("https://www.flipkart.com/")
-    await page.waitForTimeout("1000")
+    await page.waitForTimeout(1000)
     //await page.getByRole('button', { name: '✕' }).click();
     await page.getByRole('link', { name: 'Mobiles' }).dispatchEvent('click')
     
