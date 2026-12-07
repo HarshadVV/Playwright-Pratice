@@ -30,7 +30,7 @@ test("Programatic click", async ({page})=>{
 
     //Programatic click()->
     await page.goto("https://www.flipkart.com/")
-    await page.waitForTimeout(1000)
+    await page.waitForTimeout(3000)
     //await page.getByRole('button', { name: '✕' }).click();
     await page.getByRole('link', { name: 'Mobiles' }).dispatchEvent('click')
     
