@@ -6,7 +6,7 @@ import{test, expect} from "@playwright/test"
 test("Successful Login" ,async ({page})=>{
  test.slow()   
  await page.goto("https://www.saucedemo.com/")
- await page.locator("//input[@placeholder='Username1']").fill("standard_user")
+ await page.locator("//input[@placeholder='Username']").fill("standard_user")
  await page.locator("//input[@id='password']").fill("secret_sauce")
  await page.locator("input#login-button").click()
  await expect(page.locator("div#shopping_cart_container")).toBeVisible()

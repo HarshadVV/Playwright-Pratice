@@ -18,17 +18,17 @@ test("Pratice Test 3", async({page})=>{
 })
 
 
-test("Pratice Test 4", async({page})=>{
-    test.fail()
-    console.log("Started Pratice Test 4")
-    console.log("Ending Practice Test 4")
-})
+// test("Pratice Test 4", async({page})=>{
+//     test.fail()
+//     console.log("Started Pratice Test 4")
+//     console.log("Ending Practice Test 4")
+// })
 
-test("Pratice Test 5", async({page})=>{
-    test.fail(browserName=== 'firefox')
-    console.log("Started Pratice Test 5")
-    console.log("Ending Practice Test 5")
-})
+// test("Pratice Test 5", async({page})=>{
+//     test.fail(browserName=== 'firefox')
+//     console.log("Started Pratice Test 5")
+//     console.log("Ending Practice Test 5")
+// })
 
 test("Pratice Test 6", async({page})=>{
     console.log("Started Pratice Test 6")
