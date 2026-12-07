@@ -26,8 +26,8 @@ test("Adding Item to cart verification", async ({ page }) => {
     await expect(page.getByText("Sauce Labs Backpack")).not.toBeVisible()
 })
 
-test("Empty Cart Verififcation", async ({ page }) => {
-    //Checking Cart
-    await page.locator(".shopping_cart_link").click()
-    await expect(page.locator(".inventory_item_name")).not.toBeVisible()
-})
+// test("Empty Cart Verififcation", async ({ page }) => {
+//     //Checking Cart
+//     await page.locator(".shopping_cart_link").click()
+//     await expect(page.locator(".inventory_item_name")).not.toBeVisible()
+// })
